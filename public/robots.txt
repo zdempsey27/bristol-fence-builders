@@ -1,0 +1,8 @@
+# Robots.txt for Bristol Fence Builders
+# https://bristolfencebuilders.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://bristolfencebuilders.com/sitemap-index.xml
